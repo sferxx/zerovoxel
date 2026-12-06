@@ -7,7 +7,6 @@
     <em>Top-down neon voxel shooter with destructible environments, projectile grinding, and bullet-time.</em>
   </p>
 
-
 ## 🎮 Об игре / About
 
 **zerovoxel** — динамичный тактический экшен с видом сверху. Прорывайтесь через процедурно генерируемые этажи неонового комплекса, прорезайте укрытия и врагов выстрелами, замедляйте время и улучшайте снаряжение.
@@ -19,7 +18,11 @@
 ## 📸 Скриншоты / Screenshots
 
 <img width="1070" height="466" alt="chrome_oKAV9DHMaz" src="https://github.com/user-attachments/assets/2ba9857e-a3f5-4b47-bf29-6b5d874fae93" />
+<img width="282" height="134" alt="image" src="https://github.com/user-attachments/assets/5eb7e693-69a4-423d-87ac-47eaf419f709" />
+<img width="274" height="224" alt="image" src="https://github.com/user-attachments/assets/71fcb94f-a129-48b0-9a8a-0a8ebb64ef1c" />
+<img width="432" height="260" alt="image" src="https://github.com/user-attachments/assets/6f9783f6-e54a-4265-974a-c2fdf354ad38" />
 
+*In development* 
 ---
 
 ## 📄 Лицензия / License
