@@ -17,9 +17,8 @@
 
 ## 📸 Скриншоты / Screenshots
 
-<img width="1070" height="466" alt="chrome_oKAV9DHMaz" src="https://github.com/user-attachments/assets/2ba9857e-a3f5-4b47-bf29-6b5d874fae93" />
-<img width="282" height="134" alt="image" src="https://github.com/user-attachments/assets/5eb7e693-69a4-423d-87ac-47eaf419f709" />
-<img width="274" height="224" alt="image" src="https://github.com/user-attachments/assets/71fcb94f-a129-48b0-9a8a-0a8ebb64ef1c" />
+<img width="1118" height="524" alt="ZeroVoxelEngine_pCDaOIPnxT" src="https://github.com/user-attachments/assets/79577a4e-54af-42bc-8dc9-18b1808f91aa" />
+
 
 ---
 
