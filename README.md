@@ -21,7 +21,6 @@
 <img width="282" height="134" alt="image" src="https://github.com/user-attachments/assets/5eb7e693-69a4-423d-87ac-47eaf419f709" />
 <img width="274" height="224" alt="image" src="https://github.com/user-attachments/assets/71fcb94f-a129-48b0-9a8a-0a8ebb64ef1c" />
 
-*In development* 
 ---
 
 ## 📄 Лицензия / License
